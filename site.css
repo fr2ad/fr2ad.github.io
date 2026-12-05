@@ -1,3 +1,16 @@
+@font-face {
+  font-family: "Vazir";
+  src: url("fonts/vazir.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200D, U+FB50-FDFF, U+FE70-FEFF;
+}
+@font-face {
+  font-family: "DM Sans";
+  src: url("fonts/dm-sans.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
 :root {
   color-scheme: light;
   --paper: #f8f6ef;
@@ -5,7 +18,7 @@
   --muted: #4a5146;
   --line: #c1c6b8;
   --accent: #dbea95;
-  font-family: "Segoe UI", system-ui, sans-serif;
+  font-family: "Vazir", "DM Sans", "Segoe UI", system-ui, sans-serif;
 }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
@@ -17,10 +30,10 @@ a:hover { text-decoration-thickness: .14em; }
 .bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .75rem 1.5rem; padding-block: 1.1rem; }
 header.bar { border-bottom: 1px solid var(--line); }
 .bar nav, .project-links { display: flex; flex-wrap: wrap; gap: .65rem 1.4rem; }
-.handle, .language, .repos li > span { font-family: Consolas, monospace; }
+.repos li > span { font-variant-numeric: tabular-nums; }
 .handle { font-weight: 700; }
 .intro { display: grid; grid-template-columns: minmax(0, 1fr) clamp(6rem, 23vw, 12rem); gap: 2rem; align-items: center; padding-block: clamp(2.75rem, 7vw, 5rem); }
-h1, h2, .feature h3 { font-family: Georgia, serif; font-weight: 400; line-height: 1; }
+h1, h2, .feature h3 { font-weight: 600; line-height: 1; }
 h1 { margin: 0; font-size: clamp(3rem, 9.5vw, 7.3rem); letter-spacing: -.06em; overflow-wrap: anywhere; }
 .intro p { margin: 1.35rem 0 0; color: var(--muted); font-size: 1.125rem; white-space: pre-line; }
 .avatar { width: 100%; height: auto; aspect-ratio: 1; border-radius: 50%; border: 1px solid var(--line); object-fit: cover; }
@@ -31,7 +44,7 @@ h2 { font-size: clamp(2rem, 4vw, 2.7rem); margin: 0 0 1.15rem; letter-spacing: -
 .feature-app { background: var(--accent); border-color: var(--accent); }
 .language { font-size: .9rem; }
 .feature h3 { margin: .7rem 0 0; font-size: clamp(1.8rem, 4vw, 2.75rem); }
-.feature h3 span { font: 400 .62em "Segoe UI", sans-serif; }
+.feature h3 span { font-size: .62em; font-weight: 400; }
 .feature p { max-width: 40ch; margin: .85rem 0 1.3rem; }
 .project-links { margin-top: auto; font-weight: 600; }
 .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 1rem; flex-wrap: wrap; margin-bottom: 1rem; }
