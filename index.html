@@ -3,16 +3,59 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>fr2ad · GitHub Pages</title>
-  <style>
-    :root { color-scheme: light dark; font-family: system-ui, sans-serif; }
-    main { max-width: 38rem; margin: 4rem auto; padding: 0 1.5rem; line-height: 1.6; }
-  </style>
+  <meta name="description" content="Farzad Farazmand's public projects in Android, Kotlin, and AI.">
+  <title>Farzad Farazmand · Projects</title>
+  <link rel="stylesheet" href="site.css">
+  <script defer src="profile.js"></script>
 </head>
 <body>
-  <main>
-    <h1>fr2ad projects</h1>
-    <p><a href="/Khorshid/">Khorshid</a> is a Persian calendar for the Windows taskbar and desktop.</p>
+  <header class="frame bar">
+    <a class="handle" href="/">fr2ad</a>
+    <nav aria-label="Profile">
+      <a href="#repositories">Repositories</a>
+      <a href="https://github.com/fr2ad">GitHub profile</a>
+    </nav>
+  </header>
+  <main class="frame">
+    <section class="intro" aria-labelledby="name">
+      <div>
+        <h1 id="name">Farzad<br>Farazmand</h1>
+        <p id="bio">Android. Kotlin. AI.<br>Building things that last.</p>
+      </div>
+      <img class="avatar" src="https://avatars.githubusercontent.com/u/29752412?v=4&amp;s=384" width="192" height="192" alt="Farzad Farazmand’s GitHub avatar">
+    </section>
+    <section class="section" aria-labelledby="pinned">
+      <h2 id="pinned">Pinned projects</h2>
+      <div class="featured">
+        <article class="feature feature-app">
+          <span class="language">C#</span>
+          <h3>Khorshid <span lang="fa">خورشید</span></h3>
+          <p>Persian (Solar Hijri) calendar in the Windows taskbar.</p>
+          <div class="project-links"><a href="/Khorshid/">Project site</a><a href="https://github.com/fr2ad/Khorshid">Source code</a></div>
+        </article>
+        <article class="feature">
+          <span class="language">TypeScript</span>
+          <h3>botcha</h3>
+          <p>A multiplayer reverse Turing test. Four seats chat. One to three are AI bots. Find them.</p>
+          <div class="project-links"><a href="https://botcha.far2ad.space">Play botcha</a><a href="https://github.com/fr2ad/botcha">Source code</a></div>
+        </article>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="repositories">
+      <div class="section-heading">
+        <h2 id="repositories">Public repositories</h2>
+        <label id="search-control" hidden>Filter repositories <input id="search" type="search" placeholder="Name, language, or topic" autocomplete="off"></label>
+      </div>
+      <p class="status" id="results" role="status" hidden></p>
+      <ul class="repos" id="repo-list">
+        <li><div><h3><a href="https://github.com/fr2ad/Khorshid">Khorshid</a></h3><p>Persian (Solar Hijri) calendar in the Windows taskbar</p></div><span>C#</span></li>
+        <li><div><h3><a href="https://github.com/fr2ad/botcha">botcha</a></h3><p>A multiplayer reverse Turing test: four seats chat, 1–3 are AI bots. Find them.</p></div><span>TypeScript</span></li>
+        <li><div><h3><a href="https://github.com/fr2ad/EmptyStateLibrary">EmptyStateLibrary</a></h3><p>An Android library to show different states</p></div><span>Kotlin · 44 stars · Archived</span></li>
+        <li><div><h3><a href="https://github.com/fr2ad/fr2ad">fr2ad</a></h3><p>Profile README</p></div></li>
+        <li><div><h3><a href="https://github.com/fr2ad/fr2ad.github.io">fr2ad.github.io</a></h3><p>GitHub Pages for fr2ad projects</p></div><span>HTML</span></li>
+      </ul>
+    </section>
   </main>
+  <footer class="frame bar"><span>Farzad Farazmand</span><a href="https://github.com/fr2ad?tab=repositories">All repositories on GitHub</a></footer>
 </body>
 </html>
